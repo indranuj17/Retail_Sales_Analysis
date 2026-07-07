@@ -1,0 +1,9 @@
+Total Net Revenue: $25,728,630
+Total Profit: $7,558,345
+Profit Margin: 29.4%
+Total Orders: 56,339
+Avg Order Value: $456.68
+
+Top Category: Electronics ($13,413,552)
+Top Region: West ($6,374,061)
+Best Margin Region: West (29.5%)
